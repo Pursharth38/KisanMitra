@@ -1,3 +1,20 @@
 <resources>
     <string name="app_name">KisanMitra Cgc</string>
+
+    <!-- Login Screen -->
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_subtitle">Login to your KisanMitra account</string>
+    <string name="email_hint">Email or Phone</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="or_continue_with">Or continue with</string>
+
+    <!-- Validation Messages -->
+    <string name="error_empty_email">Please enter your email or phone</string>
+    <string name="error_empty_password">Please enter your password</string>
+    <string name="error_invalid_credentials">Invalid credentials. Please try again.</string>
+    <string name="login_success">Login successful!</string>
 </resources>
